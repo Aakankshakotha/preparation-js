@@ -1,0 +1,10 @@
+.comment {
+	padding: 10px;
+	margin: 5px 0;
+	border: 1px solid #ccc;
+	transition: background-color 0.5s;
+}
+
+.highlight {
+	background-color: #ffffcc;
+}

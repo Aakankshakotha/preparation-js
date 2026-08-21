@@ -1,0 +1,13 @@
+.accordion-header {
+	background: #eee;
+	cursor: pointer;
+	font-weight: bold;
+}
+
+.accordion-content {
+	display: none; /* hidden by default */
+}
+
+.accordion-item.active .accordion-content {
+	display: block;
+}
